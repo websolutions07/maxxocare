@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Book a Visit &mdash; MAXXOCARE by Dr. Anisha Grover | Kirti Nagar, New Delhi</title>
+<meta name="description" content="Book a visit at MAXXOCARE by Dr. Anisha Grover - Dental, Skin &amp; Hair Care in Kirti Nagar, New Delhi. Connect on Instagram @maxxocarebydranisha.">
+<link rel="stylesheet" href="css/style.css?v=20261227maxxo">
+<style>
+  .contact-layout-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .contact-layout-grid {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+  }
+  .contact-photo-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(8, 16, 36, 0.12);
+    border: 1px solid rgba(14, 30, 61, 0.08);
+    background: #081024;
+    margin-top: 24px;
+  }
+  .contact-photo-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    max-height: 380px;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+  .contact-photo-card:hover img {
+    transform: scale(1.02);
+  }
+  .contact-photo-badge {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background: rgba(8, 16, 36, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 10px 16px;
+    border-radius: 12px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .contact-photo-badge span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .contact-info-pill {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid rgba(14, 30, 61, 0.08);
+    box-shadow: 0 4px 20px rgba(8, 16, 36, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .contact-info-pill:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(8, 16, 36, 0.08);
+    border-color: rgba(13, 148, 136, 0.3);
+  }
+  .contact-info-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #0d9488;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav is-solid">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="MAXXOCARE by Dr. Anisha Grover"><img src="images/maxxocare-logo.png" alt="MAXXOCARE Logo" class="logo-emblem"><span>MAXXOCARE</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="doctor-details.html"><strong>Profile</strong></a>
+      <a href="blog.html">Insights</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <div class="nav-right" style="display:flex;align-items:center;gap:14px">
+      <a href="contact.html" class="btn btn--white btn--sm" style="padding:8px 18px;font-size:14px">Book a Visit <span class="icon-badge" style="width:28px;height:28px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobile-overlay"></div>
+<div class="mobile-nav-drawer" id="mobile-drawer">
+  <button class="close-btn" id="mobile-close">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Dr. Grover</a>
+  <a href="services.html">Our Services</a>
+  <a href="services-details.html">Treatment Details</a>
+  <a href="doctor-details.html"><strong>Doctor Profile</strong></a>
+  <a href="blog.html">Health Insights</a>
+  <a href="contact.html">Contact &amp; Book a Visit</a>
+</div>
+
+<!-- PAGE HERO -->
+<header class="page-hero" style="padding-top:120px;padding-bottom:40px">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> MAXXOCARE &bull; Kirti Nagar, New Delhi</span>
+      <h1 style="font-size:42px;margin:12px 0 16px">Contact Us &amp; <span class="accent">Book a Visit</span></h1>
+      <p class="lead" style="max-width:680px;margin:0 auto">Send a consultation request to MAXXOCARE by Dr. Anisha Grover in Kirti Nagar, New Delhi, or connect with us on Instagram (@maxxocarebydranisha).</p>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN CONTACT SECTION -->
+<section class="section section--cream" style="padding-top:40px;padding-bottom:90px">
+  <div class="container contact-layout-grid">
+    <!-- Left Column: Clinic Info & Consultation Photo -->
+    <div>
+      <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:24px">
+        <!-- Location Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Clinic Location</h4>
+              <span style="font-size:12px;font-weight:700;color:#0d9488">New Delhi</span>
+            </div>
+            <p style="font-size:14px;color:var(--gray-600);margin:0;line-height:1.5">G-2, Lower Ground, Kirti Nagar<br>New Delhi - 110015</p>
+            <div style="font-size:12.5px;color:var(--gray-500);margin-top:6px">Morning 10:30 AM - 1:30 PM &bull; Evening 4:30 PM - 7:30 PM</div>
+          </div>
+        </div>
+
+        <!-- Instagram & Direct Inquiry Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon" style="background:#0284c7">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Instagram &amp; Direct Connect</h4>
+              <span style="font-size:11.5px;font-weight:700;background:#dcfce7;color:#15803d;padding:2px 8px;border-radius:999px">Official Handle</span>
+            </div>
+            <p style="font-size:17px;font-weight:800;color:var(--navy-800);margin:0"><a href="https://www.instagram.com/maxxocarebydranisha/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">@maxxocarebydranisha</a></p>
+            <p style="font-size:13px;color:#0d9488;font-weight:600;margin:4px 0 0"><a href="https://www.instagram.com/maxxocarebydranisha/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">instagram.com/maxxocarebydranisha</a> &bull; Appointments &amp; Inquiries</p>
+          </div>
+        </div>
+
+        <!-- Consultation & Appointments Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon" style="background:#0f172a">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Consultation &amp; Appointments</h4>
+              <span id="clinic-live-status-pill" style="font-size:11.5px;font-weight:700;background:#dcfce7;color:#15803d;padding:2px 8px;border-radius:999px">🟢 Accepting Inquiries</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:13.5px;color:var(--gray-600);margin-top:4px">
+              <span><strong>Patient Inquiries:</strong></span>
+              <span style="color:#0d9488;font-weight:600">By Appointment / Online Form</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:13.5px;color:var(--gray-600);margin-top:2px">
+              <span><strong>Clinic Hours:</strong></span>
+              <span style="color:#64748b;font-weight:600">Morning &amp; Evening</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Refined Consultation Photo Card with Perfect Framing & No Cut-off -->
+      <div class="contact-photo-card">
+        <img src="images/patient_consultation.jpg" alt="Dental consultation with Dr. Anisha Grover at MAXXOCARE">
+        <div class="contact-photo-badge">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#2dd4bf"><path d="M12 2C9 2 7 3.5 5.5 3.5 4 3.5 3 5 3 7c0 2 .8 3 1 5 .3 2.4 1 8 3 8 1.6 0 1.4-3.4 2-5.5.3-1 .7-1.5 2-1.5s1.7.5 2 1.5c.6 2.1.4 5.5 2 5.5 2 0 2.7-5.6 3-8 .2-2 1-3 1-5 0-2-1-3.5-2.5-3.5C17 3.5 15 2 12 2Z"/></svg>
+            <strong>Dental, Skin &amp; Hair Care</strong>
+          </span>
+          <span style="color:#cbd5e1;font-size:12px">Dr. Anisha Grover</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Patient Inquiry Form -->
+    <div style="background:var(--white);border-radius:24px;padding:40px;box-shadow:0 20px 50px rgba(8,16,36,0.08);border:1px solid rgba(14,30,61,0.08)" class="booking-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px">
+        <span class="eyebrow" style="background:#e0f2fe;color:#0284c7;margin:0"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Book a Visit</span>
+        <span style="font-size:12px;font-weight:700;color:#0d9488;background:rgba(13,148,136,0.1);padding:4px 12px;border-radius:999px">🟢 New &amp; Returning Patients</span>
+      </div>
+      <h3 style="font-size:26px;color:var(--navy-800);margin:8px 0 6px">Book a Visit</h3>
+      <p style="font-size:14px;color:var(--gray-500);margin-bottom:24px">Use this form to request a consultation. Our team will reach back on the number you share, or you can connect with us on Instagram at <a href="https://www.instagram.com/maxxocarebydranisha/" target="_blank" rel="noopener" style="color:#0d9488;font-weight:600">@maxxocarebydranisha</a>.</p>
+      
+      <div id="booking-success-message" style="display:none;background:#f0fdfa;border:2px solid #0d9488;border-radius:18px;padding:28px;text-align:center;margin-bottom:20px"></div>
+
+      <form id="contact-appointment-form" style="display:flex;flex-direction:column;gap:16px">
+        <div class="form-row-2col" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div>
+            <label for="book-name" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Full Name *</label>
+            <input type="text" id="book-name" required placeholder="Your full name" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+          <div>
+            <label for="book-phone" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Contact Number *</label>
+            <input type="tel" id="book-phone" required placeholder="Your preferred phone number" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+        </div>
+
+        <div>
+          <label for="book-email" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Email Address (Optional)</label>
+          <input type="email" id="book-email" placeholder="Your email address" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+        </div>
+
+        <div class="form-row-2col" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div>
+            <label for="book-service" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Service / Inquiry Type</label>
+            <select id="book-service" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="extractions">Oral &amp; Maxillofacial Surgery (Wisdom Tooth Extraction)</option>
+              <option value="tmj">Jaw Pain / TMJ Evaluation</option>
+              <option value="aesthetics">Skin &amp; Facial Aesthetics (Microneedling, Skin Rejuvenation)</option>
+              <option value="minor-surgery">Minor Oral Surgical Procedures</option>
+              <option value="restorative">General &amp; Preventive Dentistry (Checkups, Cleanings, Fillings, Root Canals)</option>
+              <option value="soft-tissue">Hair Fall &amp; Restoration (Hair Thinning, Scalp Health)</option>
+            </select>
+          </div>
+          <div>
+            <label for="book-doctor" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Doctor</label>
+            <select id="book-doctor" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="dr-grover">Dr. Anisha Grover &mdash; Oral &amp; Maxillofacial Surgeon | Dentist</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="book-datetime" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Date &amp; Time Window (Optional)</label>
+          <input type="datetime-local" id="book-datetime" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+        </div>
+
+        <div>
+          <label for="book-notes" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Your Concern or Preferred Visit Time (Morning / Evening)</label>
+          <textarea id="book-notes" rows="3" placeholder="Tell us briefly about your concern (dental, skin or hair) and whether you prefer a morning or evening visit..." style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)"></textarea>
+        </div>
+
+        <button type="submit" id="book-submit-btn" class="btn btn--navy" style="width:100%;justify-content:center;margin-top:6px;padding:16px;font-size:15px">
+          Book a Visit <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        </button>
+        <div style="text-align:center;font-size:12px;color:var(--gray-500);margin-top:4px">🔒 Your details are kept confidential &bull; Also reachable on Instagram (@maxxocarebydranisha)</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="index.html" class="logo" aria-label="MAXXOCARE by Dr. Anisha Grover"><img src="images/maxxocare-logo.png" alt="MAXXOCARE Logo" class="logo-emblem"><span>MAXXOCARE</span></a>
+      <div class="footer-contact">
+        <div class="phone"><a href="contact.html" style="color:inherit;text-decoration:none">Contact &amp; Book a Visit</a></div>
+        <div class="email"><a href="https://www.instagram.com/maxxocarebydranisha/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">@maxxocarebydranisha</a></div>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p>One Place for Advanced Dental, Skin &amp; Hair Care.<br>G-2, Lower Ground, Kirti Nagar, New Delhi - 110015<br>Morning 10:30 AM - 1:30 PM &bull; Evening 4:30 PM - 7:30 PM</p>
+        <a href="contact.html" class="btn btn--white btn--sm">Book a Visit <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+      <div>
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor-details.html"><strong>Dr. Anisha Grover</strong></a></li>
+          <li><a href="blog.html">Insights</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="instruction.html">Aftercare Instructions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Follow</h5>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/maxxocarebydranisha/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg> Instagram (@maxxocarebydranisha)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Dr. Anisha Grover. All rights reserved.</span>
+      <span>Kirti Nagar, New Delhi&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="privacy-policy.html">Privacy Policy</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="terms.html">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=20261227maxxo"></script>
+<!-- FLOATING ACTION CONCIERGE -->
+<div class="floating-concierge" id="floating-concierge">
+  <a href="https://www.instagram.com/maxxocarebydranisha/" target="_blank" rel="noopener" class="concierge-call-btn" title="Connect with Dr. Anisha Grover on Instagram (@maxxocarebydranisha)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+  </a>
+  <a href="contact.html" class="concierge-book-btn" title="Book a Visit">
+    <span>Book a Visit</span>
+    <span class="pulse-dot"></span>
+  </a>
+</div>
+
+</body>
+</html>
